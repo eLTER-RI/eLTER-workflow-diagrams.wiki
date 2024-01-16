@@ -13,6 +13,6 @@ GDPR relevance | For biotic and abiotic observations not relevant.For survey bas
 EPIC | EPIC 1 Ingest and upload data objectsEPIC 2.1 Creation of metadata on data objectsEPIC 3.1 Quality control and data manipulationEPIC 3.2 Provenance trackingEPIC 5 Creation of eLTER Data Products
 
 ### Workflow
-![CDN generic SO data workflow](https://github.com/oggioniale/eLTER-workflow-diagrams/blob/main/images/CDN_generic_SO_data_workflow.drawio.svg)
+![CDN generic SO data workflow](https://github.com/eLTER-RI/eLTER-workflow-diagrams/blob/main/images/CDN_generic_SO_data_workflow.drawio.svg)
 
 <a href="https://app.diagrams.net/?src=github#HeLTER-RI%2FeLTER-workflow-diagrams%2Fmain%2FCDN_generic_SO_data_workflow.drawio.xml" target="_blank">Edit</a> | <a href="https://github.com/eLTER-RI/eLTER-workflow-diagrams/blob/main/images/CDN_generic_SO_data_workflow.drawio.svg" target="_blank">Download as SVG</a>
