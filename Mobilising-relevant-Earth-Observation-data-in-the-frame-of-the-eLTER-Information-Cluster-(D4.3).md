@@ -15,7 +15,7 @@ EPIC | EPIC 1 Ingest and upload data objects (if stored in the CDN)EPIC 2.1 Crea
 
 </div></b>
 
-### Workflow
+### Activity diagram
 ![CDN generic SO data workflow](https://github.com/eLTER-RI/eLTER-workflow-diagrams/blob/main/images/D4.3_EO_gen_workflow.drawio.svg)
 
 <a href="https://app.diagrams.net/?src=github#HeLTER-RI%2FeLTER-workflow-diagrams%2Fmain%2FD4.3_EO_gen_workflow.drawio.xml" target="_blank">Edit</a> | <a href="https://github.com/eLTER-RI/eLTER-workflow-diagrams/blob/main/images/D4.3_EO_gen_workflow.drawio.svg" target="_blank">Download as SVG</a>
