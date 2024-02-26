@@ -7,6 +7,9 @@
 * [Identification and extraction of Third Party data source for Information Cluster][WF_IE_TPD]
 * [Provision of geo‐spatial data for eLTER facility][WF_PGSD]
 * [Biodiversity loss ‐ Science Cases][WF_BDL]
+* [Biogeochemistry processes ‐ Science Cases][WF_BGC]
+* [Climate‐Water‐Food nexus ‐ Science Cases][WF_CWF]
+* [Socio‐ecological systems ‐ Science Cases][WF_SES]
 * [Provision and publishing data from Standard Observations][WF_SO]
 
 [home]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/Home
@@ -17,4 +20,7 @@
 [WF_IE_TPD]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/wiki/Identification-and-extraction-of-Third-Party-data-source-for-Information-Cluster
 [WF_PGSD]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/wiki/Provision-of-geo%E2%80%90spatial-data-for-eLTER-facility
 [WF_BDL]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/wiki/Biodiversity-loss-%E2%80%90-Science-Cases
+[WF_BGC]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/wiki/Biogeochemistry-processes-%E2%80%90-Science-Cases
+[WF_CWF]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/wiki/Climate%E2%80%90Water%E2%80%90Food-nexus-%E2%80%90-Science-Cases
+[WF_SES]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/wiki/Socio%E2%80%90ecological-systems-%E2%80%90-Science-Cases
 [WF_SO]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/wiki/Provision-and-publishing-data-from-Standard-Observations
