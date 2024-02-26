@@ -14,7 +14,7 @@ EPIC | EPIC 3.1 Quality control and data manipulation (format transformation)EPI
 
 </div></b>
 
-### Workflow
+### Activity diagram
 ![CDN generic SO data workflow](https://github.com/eLTER-RI/eLTER-workflow-diagrams/blob/main/images/D4.1_Extraction_ICOS-FLUXNET.drawio.svg)
 
 <a href="https://app.diagrams.net/?src=github#HeLTER-RI%2FeLTER-workflow-diagrams%2Fmain%2FD4.1_Extraction_ICOS-FLUXNET.drawio.xml" target="_blank">Edit</a> | <a href="https://github.com/eLTER-RI/eLTER-workflow-diagrams/blob/main/images/D4.1_Extraction_ICOS-FLUXNET.drawio.svg" target="_blank">Download as SVG</a>
