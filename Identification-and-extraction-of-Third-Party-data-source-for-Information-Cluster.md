@@ -1,0 +1,26 @@
+_Johannes Peterseil_
+
+Workflows title/id | Identification and extraction of third party data
+-- | --
+Aim of workflow | The retrieval of complementary data sources supporting the eLTER data frame is beneficial to eLTER and aids building the site information clusters. This addresses the identification of relevant data sources and portals (activity diagram A, Figure 8) and access and extraction of data for a selected eLTER facility (activity diagram B, Figure 9). This is relevant (a) to get additional data for data analysis or visualisation, (b) to retrieve data from eLTER sites provided through national level catalogues, or (c) to retrieve data from eLTER sites provided to other sister RIs (e.g., ICOS) or monitoring networks (e.g., ICP) (see Peterseil et al., 2022). The workflow is also valid for the extraction of statistical information (see Halada et al., 2022).This workflow applies to (a) long-term observation data provided from other data sources than eLTER covering biotic and abiotic data, and (b) retrieving data from official statistics (socio-economic data)
+Workflow description | First, in the Identification of data source, the thematic scope for data source screening is defined, e.g., by the eLTER SOs as well as the specific data requirements resulting from research questions to be addressed. Nevertheless, the thematic scope might change and be extended in future based on additional needs of the eLTER RI as well as the LTER network. The thematic scope is the filter for selecting relevant input data sources. This results in a list of relevant data sources being subject to the further assessment steps.The Data Source Assessment (assess) includes two sub-components. The first sub-component ‘Assessment Coverage’ focuses on the fitness-for-purpose addressing the thematic, spatial, and temporal coverage of the data source of interest. Currently, we do this step manually by screening and assessing relevant data sources using information provided by the metadata, websites, and personal communication. If the ‘fitness-for-purpose’ fails, the data source is not considered as relevant. The second sub-component ‘Assessment Structure’ focuses on selected elements of the FAIR principles (Wilkinson et al., 2016) dealing with the findability, accessibility, interoperability, and re-usability. In the current context, we focused on elements like: (a) data format and standard supported, (b) data access mechanisms, (c) metadata formats and standards supported, (d) metadata access mechanisms, and (e) data licence. In addition, in future procedures also data citation (e.g., availability of persistent identification for static and dynamic datasets) as well as semantic references should be taken into account. If a data source is not accessible by either direct machine-to-machine interaction (e.g., API), personal contact or download, the data source is not considered as relevant (taken from Peterseil et al., 2022).
+Input / data types / data level | relevant third party data sources accessible datasets and services
+Output /data types / data level | documentation of data sources and portalscropped datasets following the eLTER Data Specification (observation and statistical data) (Level 0)
+Roles | eLTER Data ManagementData providerData user and consumer
+IT components | eLTER DataLabs (e.g., cookie-cutter)eLTER Central Data NodeeLTER Digital Asset RegistereLTER Vocabulary ServiceReLTER, deimsPy and relevant packages
+Identification of objects (PID) | in case the data are stored in the Central Data Node (as part of the Information Cluster), persistent identification is needed. The issue of re-publishing data or data extracts needs to be clarified with the input data source (if already published via DOI)in case of on-demand extraction (no permanent storage), no persistent identifier is issued
+Metadata requirements | documentation of the third party data source with basic information on scope, data usage and licence, as well as access options and conditionsdocumentation of the extracted dataset (including provenance and processing pipelines)
+GDPR and sensitivity | not relevant
+EPIC | EPIC 1 Ingest and upload data objectsEPIC 2.1 Creation of metadata on data objectsEPIC 3.1 Quality control and data manipulationEPIC 3.2 Provenance tracking
+
+</div></b>
+
+### Activity diagram A
+![CDN generic SO data workflow](https://github.com/eLTER-RI/eLTER-workflow-diagrams/blob/main/images/D4.0_ThirdParty_Sources_gen_workflow.drawio.svg)
+
+<a href="https://app.diagrams.net/?src=github#HeLTER-RI%2FeLTER-workflow-diagrams%2Fmain%2FD4.0_ThirdParty_Sources_gen_workflow.drawio.xml" target="_blank">Edit</a> | <a href="https://github.com/eLTER-RI/eLTER-workflow-diagrams/blob/main/images/D4.0_ThirdParty_Sources_gen_workflow.drawio.svg" target="_blank">Download as SVG</a>
+
+### Activity diagram B
+![CDN generic SO data workflow](https://github.com/eLTER-RI/eLTER-workflow-diagrams/blob/main/images/D4.1_in-situ-gen-workflow.drawio.svg)
+
+<a href="https://app.diagrams.net/?src=github#HeLTER-RI%2FeLTER-workflow-diagrams%2Fmain%2FD4.1_in-situ-gen-workflow.drawio.xml" target="_blank">Edit</a> | <a href="https://github.com/eLTER-RI/eLTER-workflow-diagrams/blob/main/images/D4.1_in-situ-gen-workflow.drawio.svg" target="_blank">Download as SVG</a>
