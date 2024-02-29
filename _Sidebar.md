@@ -12,7 +12,7 @@
 * [Socio‐ecological systems ‐ Science Cases][WF_SES]
 * [Provision and publishing data from Standard Observations][WF_SO]
 
-[home]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/Home
+[home]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/wiki
 [WF_HM]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/wiki/Harvesting-metadata-from-eLTER-node-data-portals-(Digital-Asset-Registry-%E2%80%90-DAR)
 [WF_MHLD]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/wiki/Mobilising-historic-and-legacy-eLTER-data
 [WF_MHLD_TPD]: https://github.com/eLTER-RI/eLTER-workflow-diagrams/wiki/Mobilising-historic-and-legacy-eLTER-facility-data-shared-via-Third-Party-data-portals-(Use-Case-Fluxnet-and-ICOS,-D4.1)
